@@ -1,38 +1,176 @@
-.App {
-  text-align: center;
+.app {
+  max-width: 500px;
+  margin: 32px auto;
+  padding: 10px 20px;
+  border: 1px solid ;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app h1 {
+  margin: 0 0 6px;
+  font-size: 1.5rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.app h2 {
+  margin: 0 0 6px;
+  font-size: 1.5rem;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.app h3 {
+  margin: 24px 0 10px;
+  font-size: 1.0625rem;
+}
+
+.app p {
+  margin: 6px 0;
+}
+
+.profile-card {
+  padding: 0;
+}
+
+.profile-header {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.profile-header > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.avatar-container {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.student-avatar {
+  display: block;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-status {
+  position: absolute;
+  bottom: -3px;
+  left: 75%;
+  transform: translateX(-50%);
+  padding: 1px 8px;
+  color: #fff;
+  background: #777;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.avatar-online {
+  background: #4a7c52;
+}
+
+.profile-description {
+  color: #666;
+}
+
+.hobby-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.student-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-left: 8px;
+}
+
+.student-status span {
+  color: #666;
+}
+
+.online {
+  color: #26743b;
+}
+
+.offline {
+  color: #666;
+}
+
+.app button {
+  min-height: 36px;
+  padding: 6px 12px;
+  color: #222;
+  background: #f5f5f5;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.app button:hover {
+  background: #e9e9e9;
+}
+
+.app button:focus-visible {
+  outline: 2px solid #333;
+  outline-offset: 3px;
+}
+
+.student-status + button {
+  margin-top: 8px;
+}
+
+.friends-section {
+  margin-top: 28px;
+}
+
+.friends-section h2 {
+  margin-bottom: 2px;
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.friend-list {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.friend-item {
+  margin: 4px 0;
+}
+
+.friend-item p {
+  display: inline;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.app .follow-button {
+  min-height: auto;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 2px;
+}
+
+#information-short-description {
+  font-size: small;
+  color: rgb(158, 145, 145);
+}
+
+@media (max-width: 480px) {
+  .app {
+    margin: 20px auto;
+    padding: 0 14px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .profile-header {
+    flex-wrap: wrap;
+    gap: 14px;
   }
 }
